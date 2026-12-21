@@ -6,6 +6,14 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-12-21
+
+### Changed
+
+- Routine dependency and security maintenance for the development and CI tooling; the integration code shipped to Home Assistant is unchanged from 1.2.0.
+  - GitHub Actions: `actions/checkout` 6.0.2 → 7.0.1, `actions/setup-python` 6.2.0 → 7.1.0, `softprops/action-gh-release` 3.0.0 → 3.0.6, and three `home-assistant/actions/hassfest` updates (all still pinned to commit SHAs).
+  - Dev requirements: `pip` `>=26.1.1` → `>=26.3.1`, `ruff` 0.15.21 → 0.17.0, `colorlog` 6.10.1 → 6.12.0.
+
 ## [1.2.0] - 2026-09-02
 
 ### Changed
